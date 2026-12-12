@@ -1,0 +1,170 @@
+{
+  "core.router": {
+    "department": "core",
+    "model": "gemma",
+    "think": false,
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 512,
+      "temperature": 0.2
+    },
+    "status": "pilot",
+    "prompt": "src/prompts/core/router.md"
+  },
+  "core.planner": {
+    "department": "core",
+    "model": "qwen36",
+    "think": false,
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 1024,
+      "temperature": 0.2
+    },
+    "status": "pilot",
+    "prompt": "src/prompts/core/planner.md"
+  },
+  "core.assistant": {
+    "department": "core",
+    "model": "qwen9",
+    "think": false,
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 2048,
+      "temperature": 0.3
+    },
+    "status": "pilot",
+    "prompt": "src/prompts/core/assistant.md"
+  },
+  "core.coordinator": {
+    "department": "core",
+    "model": "gemma",
+    "think": false,
+    "options": {
+      "num_ctx": 8192,
+      "num_predict": 3072,
+      "temperature": 0.2
+    },
+    "status": "pilot",
+    "prompt": "src/prompts/core/coordinator.md"
+  },
+  "core.reasoning": {
+    "department": "core",
+    "model": "oss",
+    "think": "low",
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 2048,
+      "temperature": 0.2
+    },
+    "status": "pilot",
+    "prompt": "src/prompts/core/reasoning.md"
+  },
+  "research.researcher": {
+    "department": "research",
+    "model": "qwen36",
+    "think": false,
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 2048,
+      "temperature": 0.2
+    },
+    "status": "pilot",
+    "prompt": "src/prompts/research/researcher.md"
+  },
+  "education.tutor": {
+    "department": "education",
+    "model": "gemma",
+    "think": false,
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 2048,
+      "temperature": 0.4
+    },
+    "status": "pilot",
+    "prompt": "src/prompts/education/tutor.md"
+  },
+  "creative.writer": {
+    "department": "creative",
+    "model": "hermes",
+    "think": null,
+    "options": {
+      "num_ctx": 8192,
+      "num_predict": 4096,
+      "temperature": 0.7
+    },
+    "status": "pilot",
+    "prompt": "src/prompts/creative/writer.md"
+  },
+  "development.programmer": {
+    "department": "development",
+    "model": "coder",
+    "think": false,
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 2048,
+      "temperature": 0.2
+    },
+    "status": "pilot",
+    "prompt": "src/prompts/development/programmer.md"
+  },
+  "productivity.planner": {
+    "department": "productivity",
+    "model": "qwen9",
+    "think": false,
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 2048,
+      "temperature": 0.3
+    },
+    "status": "pilot",
+    "prompt": "src/prompts/productivity/planner.md"
+  },
+  "business.strategist": {
+    "department": "business",
+    "model": "qwen36",
+    "think": false,
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 2048,
+      "temperature": 0.3
+    },
+    "status": "pilot",
+    "prompt": "src/prompts/business/strategist.md"
+  },
+  "security.auditor": {
+    "department": "security",
+    "model": "qwen36",
+    "think": false,
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 2048,
+      "temperature": 0.1
+    },
+    "status": "pilot",
+    "prompt": "src/prompts/security/auditor.md"
+  },
+  "data.analyst": {
+    "department": "data",
+    "model": "oss",
+    "think": "low",
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 2048,
+      "temperature": 0.1
+    },
+    "status": "pilot",
+    "prompt": "src/prompts/data/analyst.md"
+  },
+  "quality.reviewer": {
+    "department": "quality",
+    "model": "gemma",
+    "think": false,
+    "options": {
+      "num_ctx": 8192,
+      "num_predict": 2048,
+      "temperature": 0.1
+    },
+    "status": "pilot",
+    "prompt": "src/prompts/quality/reviewer.md"
+  }
+}

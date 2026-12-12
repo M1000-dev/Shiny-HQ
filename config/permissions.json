@@ -1,0 +1,7 @@
+{
+  "web": false,
+  "execute_code": false,
+  "write_files": false,
+  "external_services": false,
+  "public_reference_search": true
+}

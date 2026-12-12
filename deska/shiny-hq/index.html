@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Shiny HQ</title><link rel="stylesheet" href="style.css"><script src="/__deska/sdk.js"></script><script defer src="report.js"></script><script defer src="app.js"></script></head>
+<body><header><img src="icon.svg" alt=""><div><strong>Shiny HQ</strong><small>Resultados del equipo de IA</small></div><span id="host">Vista local</span></header>
+<main>
+<div class="toolbar"><label class="pick">Abrir informe<input id="file" type="file" accept=".json,application/json"></label><button id="clear" disabled>Limpiar</button></div>
+<p id="message" role="status">En Shiny HQ, abre Resultado → Exportar a Deska. Selecciona el JSON generado aquí.</p>
+<section id="empty"><img src="icon.svg" alt=""><h1>Tu trabajo, en el escritorio</h1><p>Consulta el resultado, los departamentos participantes, las limitaciones y las fuentes de un encargo completado. No necesita conexión a los modelos.</p></section>
+<section id="report" hidden>
+<div class="reporthead"><span class="tag">Informe importado · no en vivo</span><h1 id="title"></h1><p id="meta"></p></div>
+<nav aria-label="Vista del informe"><button data-tab="result" aria-pressed="true">Resultado</button><button data-tab="plan" aria-pressed="false">Equipo</button><button data-tab="sources" aria-pressed="false">Fuentes</button></nav>
+<div id="result" class="page"><div id="delivery" class="delivery"></div><h2>Limitaciones</h2><ul id="limitations"></ul></div>
+<div id="plan" class="page" hidden><h2>Plan ejecutado</h2><ol id="steps"></ol></div>
+<div id="sources" class="page" hidden><h2>Referencias usadas</h2><ul id="refs"></ul><p class="muted">El informe no incluye los textos privados originales de la biblioteca ni los adjuntos.</p></div>
+<div class="toolbar actions"><button id="copy" disabled>Copiar resultado</button><button id="save" disabled>Guardar texto</button></div>
+</section>
+</main><footer>Importación manual · sin acceso a Ollama, red, credenciales ni bases de datos.</footer></body></html>

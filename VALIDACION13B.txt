@@ -1,0 +1,9 @@
+SHINY HQ · PILOTO 13B · 12 de diciembre de 2026
+Shiny-HQ-Piloto13B-Entrega.zip
+SHA-256  55C133A3081C9A618D5869288E1A3432E47C1AA2EDA7FCBF1DFCC241DD33466E
+18104125 bytes · 250 archivos · CRC correcto · 249 hashes verificados más el manifiesto
+Proyecto local · 282 pruebas aprobadas en 39,282 s
+Extracción temporal independiente · 282 pruebas aprobadas en 41,746 s
+Capturas desde la extracción · 18 escenarios Qt offscreen, sin avisos QML
+Python 3.12.10 y PySide6 6.12.1 en el entorno preexistente. Proveedor de pruebas sin inferencia remota.
+Sin instalación limpia ni validación en Deska real.

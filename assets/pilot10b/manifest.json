@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "license": "Original Shiny HQ procedural artwork; no external images.",
+  "frameWidth": 64,
+  "frameHeight": 80,
+  "frames": 4,
+  "poses": [
+    "idle",
+    "planning",
+    "processing",
+    "retrieving",
+    "delivery",
+    "reviewing",
+    "correcting",
+    "completed",
+    "paused",
+    "error",
+    "attention",
+    "planned"
+  ],
+  "departments": [
+    "knowledge",
+    "core",
+    "quality",
+    "research",
+    "education",
+    "development",
+    "security",
+    "creative",
+    "business",
+    "data",
+    "productivity"
+  ]
+}

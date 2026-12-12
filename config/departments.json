@@ -1,0 +1,42 @@
+{
+  "core": {
+    "description": "Dirección y asistencia general",
+    "status": "pilot"
+  },
+  "research": {
+    "description": "Investigación y fuentes",
+    "status": "pilot"
+  },
+  "education": {
+    "description": "Enseñanza",
+    "status": "pilot"
+  },
+  "creative": {
+    "description": "Creatividad y diseño",
+    "status": "pilot"
+  },
+  "development": {
+    "description": "Software y depuración",
+    "status": "pilot"
+  },
+  "productivity": {
+    "description": "Organización y documentos",
+    "status": "pilot"
+  },
+  "business": {
+    "description": "Negocios y estrategia",
+    "status": "pilot"
+  },
+  "security": {
+    "description": "Seguridad defensiva",
+    "status": "pilot"
+  },
+  "data": {
+    "description": "Matemáticas y datos",
+    "status": "pilot"
+  },
+  "quality": {
+    "description": "Control de calidad",
+    "status": "pilot"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "qwen9": {
+    "name": "qwen3.5:9b",
+    "kind": "generation",
+    "think_values": [
+      false,
+      true
+    ]
+  },
+  "gemma": {
+    "name": "gemma4:26b",
+    "kind": "generation",
+    "think_values": [
+      false,
+      true
+    ]
+  },
+  "qwen36": {
+    "name": "qwen3.6:27b",
+    "kind": "generation",
+    "think_values": [
+      false,
+      true
+    ]
+  },
+  "qwen27": {
+    "name": "qwen3.5:27b",
+    "kind": "generation",
+    "think_values": [
+      false,
+      true
+    ]
+  },
+  "coder": {
+    "name": "qwen3-coder:30b",
+    "kind": "generation",
+    "think_values": [
+      false
+    ]
+  },
+  "oss": {
+    "name": "gpt-oss:20b",
+    "kind": "generation",
+    "think_values": [
+      "low",
+      "medium",
+      "high"
+    ]
+  },
+  "hermes": {
+    "name": "hf.co/bartowski/NousResearch_Hermes-4-14B-GGUF:Q4_K_M",
+    "kind": "generation",
+    "think_values": [
+      true
+    ]
+  },
+  "primus": {
+    "name": "hf.co/mradermacher/Llama-Primus-Merged-GGUF:Q4_K_M",
+    "kind": "generation",
+    "think_values": []
+  },
+  "embedding": {
+    "name": "qwen3-embedding:4b",
+    "kind": "embedding",
+    "think_values": []
+  }
+}

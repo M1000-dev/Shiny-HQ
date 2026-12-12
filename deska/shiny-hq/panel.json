@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "shiny-hq-reports",
+  "name": "Shiny HQ",
+  "version": "0.4.0",
+  "description": "Explora informes reales revisados por el equipo multiagente de Shiny HQ, sin exponer sus servidores.",
+  "author": "Shiny HQ",
+  "icon": "icon.svg",
+  "color": "#8374dc",
+  "category": "productivity",
+  "permissions": ["clipboard-write"],
+  "sdk": 1,
+  "contributes": {"panel": {"entry": "index.html", "scope": "workspace", "size": {"width": 520, "height": 620}}}
+}

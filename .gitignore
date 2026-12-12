@@ -1,0 +1,50 @@
+﻿
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Bases de datos y registros
+*.sqlite3
+*.sqlite3-*
+*.db
+logs/
+
+# Documentos locales
+knowledge/
+
+# Respaldos y archivos comprimidos
+backup*/
+*.zip
+
+# Modelos de IA
+*.gguf
+*.safetensors
+*.pth
+*.ckpt
+
+# Seguridad y configuracion privada
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.ssh/
+config/nodes.json
+config/*.local.json
+
+# Editores
+.vscode/
+.idea/
+
+
+# Shiny HQ generated exports (may contain private data)
+outputs/
+
+config/nodes.json
+outputs/
+
+# Archivos generados y capturas locales
+/output/
+/evidencia/
